@@ -1,0 +1,21 @@
+{
+  "name": "orangehrm-group-playwright",
+  "version": "1.0.0",
+  "description": "Shared OrangeHRM Playwright framework with Member 1, Member 2 and Member 3 test suites",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:logout": "playwright test tests/logout.spec.js",
+    "report": "playwright show-report reports/html-report",
+    "test:pim": "playwright test tests/pim.spec.js",
+    "test:member1": "playwright test tests/login.spec.js tests/dashboard.spec.js tests/logout.spec.js",
+    "test:admin": "playwright test tests/admin.spec.js",
+    "test:recruitment": "playwright test tests/recruitment.spec.js",
+    "test:member3": "playwright test tests/admin.spec.js tests/recruitment.spec.js",
+    "excel": "python utils/update_excel.py OrangeHRM_SQA_Test_Cases_All_25.xlsx reports/results.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}

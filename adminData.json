@@ -1,0 +1,11 @@
+{
+  "newUser": { "role": "ESS", "status": "Enabled", "password": "TempTest@2026" },
+  "existingUsername": "Admin",
+  "searchUsername": "Admin",
+  "passwordBoundary": { "belowMin": "Abc@12", "atMin": "Abcd@12", "minLength": 7 },
+  "messages": {
+    "required": "Required",
+    "alreadyExists": "Already exists",
+    "passwordTooShort": "at least 7 characters"
+  }
+}

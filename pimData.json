@@ -1,0 +1,12 @@
+{
+  "middleName": "Ahmed",
+  "lastName": "Automation",
+  "loginPassword": "TempTest@2026",
+  "firstNameMax": "ABCDEFGHIJKLMNOPQRSTUVWXYZABCD",
+  "firstNameOverMax": "ABCDEFGHIJKLMNOPQRSTUVWXYZABCDE",
+  "messages": {
+    "required": "Required",
+    "duplicateId": "Employee Id already exists",
+    "tooLong": "30 characters"
+  }
+}

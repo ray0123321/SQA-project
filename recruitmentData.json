@@ -1,0 +1,9 @@
+{
+  "candidate": { "lastName": "Candidate", "emailDomain": "example.com" },
+  "invalidEmail": "abc.com",
+  "firstNameMaxLength": 30,
+  "messages": {
+    "invalidEmail": "Expected format",
+    "tooLong": "30 characters"
+  }
+}

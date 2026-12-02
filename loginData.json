@@ -1,0 +1,10 @@
+{
+  "invalidUsername": { "username": "WrongUser", "password": "admin123" },
+  "invalidPassword": { "username": "Admin", "password": "WrongPass123" },
+  "expectedDashboardWidgets": ["Time at Work", "My Actions", "Quick Launch"],
+  "messages": {
+    "invalidCredentials": "Invalid credentials",
+    "required": "Required"
+  },
+  "longUsernameLength": 256
+}
