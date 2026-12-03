@@ -7,8 +7,8 @@
 ## Group members
 | Name | Student ID |
 |---|---|
-| Sidra Jahangir | F23BSCS015 |
-| Rayha Azim | F23BSCS005 |
+| Sidra Jahangir | F23BSCS005 |
+| Rayha Azim | F23BSCS015 |
 | Fatima Hassan | F23BSCS035 |
 
 ## Module split
